@@ -1,0 +1,94 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Oaken Slipstream",
+    "slug": "oaken-slipstream",
+    "genre": "runner",
+    "seed": 850260069,
+    "os_target": "all",
+    "edition": "rust-web",
+    "language": "rust",
+    "components": {
+      "hazard": {
+        "slot": "hazard",
+        "id": "wall_gaps",
+        "name": "Wall Gaps",
+        "desc": "Rows of blocks with gaps to slip through"
+      },
+      "movement": {
+        "slot": "movement",
+        "id": "frog_hop",
+        "name": "Frog Hop",
+        "desc": "One hop in any direction"
+      },
+      "rules": {
+        "slot": "rules",
+        "id": "crossing_goal",
+        "name": "Crossing Goal",
+        "desc": "Cross to the top again and again",
+        "extra": {
+          "controls": "Arrow keys or W A S D to move. Hold a key to keep moving.",
+          "intro": "Cross the field to the top, again and again. Every crossing is busier."
+        }
+      },
+      "style": {
+        "slot": "style",
+        "id": "cartoon",
+        "name": "Cartoon",
+        "desc": "Round, friendly shapes with bold outlines",
+        "extra": {
+          "font": "\"Trebuchet MS\", \"Comic Sans MS\", \"Chalkboard SE\", sans-serif",
+          "frame": "solid",
+          "radius": "24px"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "violet_neon",
+        "name": "Violet Neon",
+        "desc": "Violet on midnight purple, eerie square-wave sound",
+        "extra": {
+          "accent": "#C084FC",
+          "bg": "#170B2E",
+          "danger": "#FACC15",
+          "root": "123.47",
+          "scale": "0, 2, 3, 7, 8",
+          "tempo": "128",
+          "text": "#F1E4FF",
+          "wave": "Square"
+        }
+      }
+    },
+    "params": {
+      "hazards": 4,
+      "height": 17,
+      "hue_shift": -24,
+      "lanes": 3,
+      "targets": 5,
+      "tick_ms": 124,
+      "tone_shift": 3,
+      "turn_limit": 797,
+      "width": 13
+    },
+    "description": "Oaken Slipstream is a dodging game with Frog Hop movement, Wall Gaps as hazards and Crossing Goal rules. It gets harder as you play, keeps your best score and has sound synthesized in code. Rust, browser window; covered by tests, no extra dependencies."
+  },
+  "fingerprint": "1d26682528f365b4cca42a13c8fee9a4ea5220f08138a01dd12143aa8b2e41ca",
+  "files": [
+    "Cargo.toml",
+    "src/lib.rs",
+    "src/base.rs",
+    "src/main.rs",
+    "src/rng.rs",
+    "tests/cli.rs",
+    "README.md",
+    "src/gui.rs",
+    "src/app.rs",
+    "src/audio.rs",
+    "assets/index.html",
+    "tests/gui.rs",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
